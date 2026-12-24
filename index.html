@@ -320,6 +320,15 @@
   #company::placeholder { color: #a3adb9; }
   #company:focus::placeholder { color: transparent; }
   textarea.q-in { resize: vertical; min-height: 100px; line-height: 1.55; }
+  .q-none { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+  .item .q-none { margin-top: 8px; }
+  .item .q-h { margin: 6px 0 0; }
+  .q-nonebtn { border: 1.5px dashed #b6c2cf; background: #fff; border-radius: 999px; padding: 8px 14px; color: #4a5868; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .q-nonebtn:hover { border-color: var(--accent); }
+  .q-nonebtn[aria-pressed="true"] { border: 1.5px solid var(--accent); background: var(--accent-soft); color: #0a5fc4; }
+  .q-nonebtn[aria-pressed="true"]::before { content: "✓ "; }
+  .q-blank { border-left: 3px solid var(--warn); padding-left: 14px; display: grid; gap: 8px; }
+  .cardno { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: #f6f8fb; color: var(--sub); font-size: 14px; }
   .q-chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .q-chip { border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 10px 16px; color: var(--ink); font-weight: 500; transition: border-color .12s, background .12s; }
   .q-chip:hover { border-color: #b9d8ff; }
